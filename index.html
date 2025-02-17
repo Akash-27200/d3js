@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COVID-19 Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>COVID-19 Data Dashboard</h1>
+            <p>Interactive visualization of COVID-19 statistics across countries</p>
+        </header>
+
+        <div class="filters">
+            <h2>Select Countries</h2>
+            <div id="country-filters" class="country-buttons"></div>
+        </div>
+
+        <div class="charts-grid">
+            <div class="chart-card">
+                <h2>Total Cases by Country</h2>
+                <div id="bar-chart"></div>
+            </div>
+
+            <div class="chart-card">
+                <h2>Active Cases Distribution</h2>
+                <div id="pie-chart"></div>
+            </div>
+
+            <div class="chart-card full-width">
+                <h2>Total Deaths Trend</h2>
+                <div id="line-chart"></div>
+            </div>
+        </div>
+
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
